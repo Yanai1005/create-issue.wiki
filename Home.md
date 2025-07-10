@@ -1,2 +1,2 @@
 Welcome to the create-issue wiki!
-![image](https://github.com/user-attachments/assets/9e968532-8846-4872-bc2d-402cdbb18545)
+![image](https://github.com/user-attachments/assets/a24001c0-5c1a-448b-83d7-5ad750301809)
